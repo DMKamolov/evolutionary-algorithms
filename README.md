@@ -2,14 +2,14 @@
 
 My portfolio for the Introduction to Classical Methods in Optimization module of DCS 340 at Bates College: the class notebooks, my notes, and the investigations I built on top of them.
 
-More about me: [diyorkamolov.me](https://diyorkamolov.me)
+More about me: [diyor.me](https://diyor.me)
 
 ## Start here
 
 | If you want to… | Open |
 |---|---|
 | See what we did in class | [Class notebooks](weeks/week-02-03-classic-optimization/class-code/) |
-| Read the concepts in plain language | [Notes: classic optimization](weeks/week-02-03-classic-optimization/notes.md) |
+| Read the concepts I learned in class | [Notes: classic optimization](weeks/week-02-03-classic-optimization/notes.md) |
 | See my own investigations | [Playground notebook](weeks/week-02-03-classic-optimization/playground.ipynb) |
 | See how I connect Colab, VS Code, Claude, Gemini, and GitHub | [WORKFLOW.md](WORKFLOW.md) |
 
@@ -21,9 +21,10 @@ More about me: [diyorkamolov.me](https://diyorkamolov.me)
 
 ## How I used generative AI
 
-This module encourages using AI tools, so here is exactly how I used them.
+This module encourages using AI tools, so here is how I used them.
 
-- **Claude (Anthropic)** read the week 2–3 slides and both class notebooks and drafted the structure of this repo, for visualization of plots, learning more about specific math problems, and understanding what methods do step by step. I also used Claude Code to refine my website and repo structure. 
+- **Claude (Anthropic)** read the week 2–3 slides and both class notebooks and drafted the structure of this repo, for visualization of plots, learning more about specific math problems, and understanding what methods do step by step.
+- I also used Claude Code to refine my website and repo structure. 
 
 ## Repository layout
 
